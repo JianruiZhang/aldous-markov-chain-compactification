@@ -1,7 +1,7 @@
 # Topological Realization, Ray–Knight Compactification, and Branch-Point Obstructions for Pseudofinite Reversible Markov Chains
 
 **Author:** Jianrui Zhang  
-**Problem Reference:** [David Aldous's Open Problem on Compactifications of Finite Reversible Markov Chains](https://www.stat.berkeley.edu/~aldous/Research/OP/compact.html) 
+**Problem Reference:** [David Aldous's Open Problem on Compactifications of Finite Reversible Markov Chains](https://www.stat.berkeley.edu/~aldous/Research/OP/compact.html)  
 **Preprint:** [arXiv:2612.34790](https://arxiv.org/abs/2612.34790) (`math.PR`)  
 
 This repository contains the manuscript, reproducible Python figure-generation script, and complete **Lean 4.36.0** (Mathlib) formalization resolving David Aldous's open problem on topological realizations and compactifications of limits of sequences of finite reversible Markov chains without $L^2$-cutoff.
